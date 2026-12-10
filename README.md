@@ -9,6 +9,7 @@
 ![Licencia](https://img.shields.io/github/license/DulceNev/legion-del-mal)
 
 # 🦹‍♂️ La Legión del Mal - Desde local wuuu
+### grupo dedicado a atrapar malos!
 
 > _"El mundo no se conquista con fuerza bruta, se conquista con un buen plan y control de versiones."_
 > — Lex Luthor, fundador
