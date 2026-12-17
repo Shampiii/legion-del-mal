@@ -45,7 +45,7 @@ Iron Man no es un combatiente prioritario como Superman o Batman, pero su **tecn
 **No enfrentar. Neutralizar su tecnología.**
 La prioridad con Iron Man no es el combate, es inutilizar a JARVIS. Sin JARVIS, Stark es un tipo brillante en un traje. Con JARVIS, es una red de vigilancia global. El virus anti-JARVIS v3.1 de Brainiac es la pieza clave de la Operación Banco Mundial.
 
-Si el combate es inevitable: Magneto. La armadura de Iron Man es metal.
+(ﾉ´ヮ`)ﾉ*:・゚✧
 
 ---
 
