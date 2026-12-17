@@ -10,6 +10,7 @@
 ## Poderes confirmados
 
 - Fuerza prácticamente ilimitada
+- Guapura extrema
 - Vuelo a velocidad superior a la luz
 - Invulnerabilidad (excepto Kryptonita y magia)
 - Visión de calor, rayos X, microscópica y telescópica
