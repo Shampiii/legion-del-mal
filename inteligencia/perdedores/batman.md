@@ -26,14 +26,6 @@
 | Sus aliados | Robin y Batgirl son más vulnerables que él               | ❌ Lex prohíbe atacar a los sidekicks menores (no por moral, por relaciones públicas) |
 | El Joker    | Batman se obsesiona con el Joker. Puede cegar su juicio. | ✅ Joker como distracción confirmada en OBM-001                                       |
 
-## Patrones de comportamiento
-
-- Opera exclusivamente de noche en Gotham (20:00 - 05:00)
-- Se ausenta de Gotham solo para misiones de la Liga de la Justicia
-- **Punto clave:** Batman siempre tiene un plan de contingencia. SIEMPRE. Incluso contra sus aliados. Asumir que no tiene un plan contra la Legión es suicida.
-- Revisa cada detalle tres veces. Si algo parece una trampa, no caerá.
-- La Baticueva tiene sistemas de seguridad que ni Brainiac ha podido penetrar remotamente.
-
 ## Encuentros anteriores con la Legión
 
 | Fecha   | Misión                       | Resultado                                                                           |
